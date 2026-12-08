@@ -63,16 +63,6 @@
 <br/>
 <br/>
 
-## :mailbox: Contact me
-
-<br/>
-<br/>
-
-***<p align="center"> [<img height="55" src="image/website.png">](https://my-special-portfolio.vercel.app/)[<img height="55" src="image/facebook.png">](https://www.facebook.com/profile.php?id=61577901490891)[<img height="55" src="image/youtube.png">](https://www.youtube.com/@mahmoodhassan7655) </p>***
-
-<br/>
-<br/>
-
 ## :zap: What I Offer
 
 <p align="center">
@@ -107,13 +97,6 @@
 <img height="150" src="image/MongoDB.png"/>
 <img height="150" src="image/JWT.png"/>
 </p>
-
-<br/>
-<br/>
-
-## :globe_with_meridians: My channel
-
-***<p align="center"> [<img width="350" src="image/fb.png">](https://www.facebook.com/profile.php?id=61577901490891)[<img  width="350" src="image/yt.png">](https://www.youtube.com/@mahmoodhassan7655) </p>***
 
 <br/>
 <br/>
