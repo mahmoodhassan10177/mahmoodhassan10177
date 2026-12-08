@@ -28,6 +28,34 @@
   />
 </p>
 
+## :globe_with_meridians: Social Links
+
+<p align="center">
+  <a href="https://www.pinterest.com/hmahmood071/">
+    <img height="55" src="image/pinterest.png" alt="Pinterest" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.facebook.com/profile.php?id=61577901490891">
+    <img height="55" src="image/facebook.png" alt="Facebook" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.youtube.com/@mahmoodhassan7655">
+    <img height="55" src="image/youtube.png" alt="YouTube" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/mahmoodhassan10177">
+    <img height="55" src="image/instagram.png" alt="Instagram" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.reddit.com/user/mahmoodhassan10177/">
+    <img height="55" src="image/reddit.png" alt="Reddit" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/mhassan_mukul">
+    <img height="55" src="image/twitter.png" alt="Twitter" />
+  </a>
+</p>
+
 ## :chart_with_upwards_trend: My Journey & Expertise
 
 <img  src="image/journey.png" />
