@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://mahmood-web-portfolio.vercel.app/">
     <img
-      src="image/banner.gif"
+      src="image/banner.png"
       alt="Mahmood Hassan - Web Development Banner"
       width="100%"
     />
