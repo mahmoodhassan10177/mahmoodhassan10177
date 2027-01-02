@@ -1,13 +1,26 @@
-<a href="https://mahmood-web-portfolio.vercel.app/">
-<img src="image/banner.gif" />
-</a>
+<p align="center">
+  <a href="https://mahmood-web-portfolio.vercel.app/">
+    <img
+      src="image/banner.gif"
+      alt="Mahmood Hassan - Web Development Banner"
+      width="100%"
+    />
+  </a>
+</p>
+
+<br/>
 
 ## :muscle: My Chosen Goal
 
 <br />
 <br />
 <br />
-<h3 align="center">My chosen goal is to learn web development more thoroughly, build my skills, <br/> and prepare myself to launch a great career.</h3>
+
+<h3 align="center">
+  My chosen goal is to learn web development more thoroughly, build my skills,
+  and prepare myself to launch a great career.
+</h3>
+
 <br />
 <br />
 <br />
@@ -100,5 +113,3 @@
 
 <br/>
 <br/>
-
-[![Starred on StarSwap](https://www.fenriryt.me/badge/mahmoodhassan10177)](https://www.fenriryt.me/u/mahmoodhassan10177?ref=badge)
