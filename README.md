@@ -1,5 +1,5 @@
 <a href="https://mahmood-web-portfolio.vercel.app/">
-<img src="image/banner.png" />
+<img src="image/banner.gif" />
 </a>
 
 ## :muscle: My Chosen Goal
